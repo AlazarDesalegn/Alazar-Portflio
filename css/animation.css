@@ -1,0 +1,372 @@
+/* =========================
+   Page Animations
+========================= */
+
+
+/* Loader Animation */
+
+.loader-circle{
+
+    animation:
+    spin 1s linear infinite;
+
+}
+
+
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+
+
+
+/* Hero Text Animation */
+
+
+.hero-content{
+
+    animation:fadeLeft 1s ease forwards;
+
+}
+
+
+
+.hero-image{
+
+    animation:fadeRight 1s ease forwards;
+
+}
+
+
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+        transform:translateX(-50px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+
+
+
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+        transform:translateX(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+
+
+
+
+
+
+/* Profile Floating Effect */
+
+
+.image-box{
+
+    animation:floatImage 4s ease-in-out infinite;
+
+}
+
+
+
+@keyframes floatImage{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-20px);
+
+    }
+
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+
+
+/* Button Animation */
+
+
+.btn{
+
+    position:relative;
+    overflow:hidden;
+
+}
+
+
+
+.btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+    height:100%;
+
+    top:0;
+    left:0;
+
+    background:rgba(255,255,255,.2);
+
+    transition:.4s;
+
+}
+
+
+
+.btn:hover::before{
+
+    width:100%;
+
+}
+
+
+
+
+
+
+
+/* Card Hover */
+
+
+.skill-card,
+.service-card,
+.project-card{
+
+    transition:.4s;
+
+}
+
+
+
+.skill-card:hover,
+.service-card:hover,
+.project-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.3);
+
+}
+
+
+
+
+
+
+
+/* Scroll Reveal */
+
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:1s;
+
+}
+
+
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+
+
+
+
+
+/* Gradient Animation */
+
+
+.logo span, .typing{
+
+    background:
+    linear-gradient(
+    90deg,
+    #2563eb,
+    #38bdf8,
+    #2563eb
+    );
+
+
+    background-size:200%;
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+    animation:
+    gradientMove 3s infinite linear;
+
+}
+
+
+
+@keyframes gradientMove{
+
+
+    from{
+
+        background-position:0%;
+
+    }
+
+
+    to{
+
+        background-position:200%;
+
+    }
+
+}
+
+
+
+
+
+
+
+/* Social Icon Animation */
+
+
+.social-links a:hover i{
+
+    animation:
+    iconBounce .5s;
+
+}
+
+
+
+@keyframes iconBounce{
+
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.3);
+
+    }
+
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+
+
+
+
+/* Section Title Animation */
+
+
+.section-title h2{
+
+    animation:
+    titleMove .8s ease;
+
+}
+
+
+
+@keyframes titleMove{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

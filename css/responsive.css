@@ -1,0 +1,330 @@
+/* =========================
+   Large Tablets
+========================= */
+
+@media(max-width:1100px){
+
+.hero-container{
+
+    flex-direction:column-reverse;
+    text-align:center;
+
+}
+
+
+.hero-content p{
+
+    margin:auto;
+
+}
+
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+
+.social-links{
+
+    justify-content:center;
+
+}
+
+
+.hero-image{
+
+    margin-top:40px;
+
+}
+
+
+.hero-content h1{
+
+    font-size:55px;
+
+}
+
+
+
+}
+
+
+
+
+
+/* =========================
+   Tablets
+========================= */
+
+
+@media(max-width:900px){
+
+
+.nav-links{
+
+    position:fixed;
+    top:80px;
+    right:-100%;
+    width:280px;
+    height:calc(100vh - 80px);
+    background:var(--card);
+    flex-direction:column;
+    padding:40px;
+    transition:.4s;
+    gap:25px;
+
+}
+
+
+
+.nav-links.active{
+
+    right:0;
+
+}
+
+
+
+.menu-btn{
+
+    display:block;
+
+}
+
+
+
+.hero-content h1{
+
+    font-size:45px;
+
+}
+
+
+
+.hero-content h2{
+
+    font-size:26px;
+
+}
+
+
+
+.image-box{
+
+    width:300px;
+    height:300px;
+
+}
+
+
+
+.stats-container{
+
+    flex-direction:column;
+    gap:40px;
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   Mobile Devices
+========================= */
+
+
+@media(max-width:600px){
+
+
+
+.container{
+
+    width:92%;
+
+}
+
+
+
+.logo{
+
+    font-size:25px;
+
+}
+
+
+
+.hero{
+
+    padding-top:100px;
+
+}
+
+
+
+.hero-content h1{
+
+    font-size:38px;
+
+}
+
+
+
+.hero-content h2{
+
+    font-size:22px;
+
+}
+
+
+
+.hero-content p{
+
+    font-size:15px;
+
+}
+
+
+
+.hero-buttons{
+
+    flex-direction:column;
+
+}
+
+
+
+.btn{
+
+    width:100%;
+    text-align:center;
+
+}
+
+
+
+.image-box{
+
+    width:230px;
+    height:230px;
+
+}
+
+
+
+.section-title h2{
+
+    font-size:32px;
+
+}
+
+
+
+.about-card{
+
+    padding:25px;
+
+}
+
+
+
+.skills-container{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.service-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.stats h2{
+
+    font-size:38px;
+
+}
+
+
+
+.cta h2{
+
+    font-size:32px;
+
+}
+
+
+
+.social-links a{
+
+    width:40px;
+    height:40px;
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   Small Phones
+========================= */
+
+
+@media(max-width:400px){
+
+
+.hero-content h1{
+
+    font-size:32px;
+
+}
+
+
+.image-box{
+
+    width:200px;
+    height:200px;
+
+}
+
+
+
+.navbar{
+
+    height:70px;
+
+}
+
+
+
+}
+@media(max-width:800px){
+
+
+.contact-container{
+
+grid-template-columns:1fr;
+
+}
+
+
+}
